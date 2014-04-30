@@ -1,1 +1,1 @@
-This page holds documentation on how to install and run [HTCondor](http://research.cs.wisc.edu/htcondor) and [IPOP](http://ipop-project.org) overlays for the [GLEON](http://gleon.org) Research And [PRAGMA](http://www.pragma-grid.net) Lake Expedition (GRAPLE)
+This Wiki holds documentation on how to install and run [HTCondor](http://research.cs.wisc.edu/htcondor) and [IPOP](http://ipop-project.org) overlays for the [GLEON](http://gleon.org) Research And [PRAGMA](http://www.pragma-grid.net) Lake Expedition (GRAPLE)
