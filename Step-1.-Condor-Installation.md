@@ -1,0 +1,38 @@
+# Condor Software Download 
+1. Go to [http://research.cs.wisc.edu/htcondor/downloads/](http://research.cs.wisc.edu/htcondor/downloads/), and download the most current stable version as shown below. 
+1. Check the file '**condor-8.0.6-225363-Windows-x86.msi**' 
+1. Scroll down and fill out the required form
+   * check the “**I have read and agreed to the license agreement for HTCondor 8.0.6.**”
+   * Input your _name_, _email_, _organization name_, and _organization URL_.
+   * May want to check subscription options
+1. Click the '**Submit Download Request**' Button on the bottom.
+1. Click the link to download the installation file. 
+   * If it is successfully downloaded, you can find it in your ‘**Download**’ folder.
+   * Else If the 404 page is appeared, it means that there is a problem in the HTCondor server side so please try again few minutes or hours later.
+   * Else, please contact your IT staff to figure out a problem. 
+
+***
+
+# Installation through Installation Wizard
+1. Find the downloaded installation file ‘**condor-8.0.6-225363-Windows-x86l.msi**’ in your ‘**Download**’ folder. 
+1. Double-click  the file.
+   * Depending on your computer setting, a ‘security warning dialog’ window may be popped up as follows and click the ‘**Run**’ Button. 
+1. When a setup wizard launches as below, click ‘**Next**’ button.
+1. Read the ‘**End-User License Agreement**’ and check the ‘**I accept the terms in the License Agreement**’ box. Then click ‘**Next**’.
+1. Select the ‘**Join an existing HTCondor Pool**’ option and enter the ‘**???.???.???.???**’ in the ‘**Hostname of Central Manager**’ input box and then click ‘**Next**’.
+1. Check ‘**Submit jobs to HTCondor Pool**’ and select the ‘**When keyboard has been idle for 15 minutes and CPU is idle**’ option, and then click ‘**Next**’.
+1. Enter ‘**???.???.???**’ in  the ‘**Accounting Domain**’ box then click ‘**Next**’.
+1. Enter ‘**????.????.???.???**’ into the ‘**Hostname of SMTP Server**’ text box and enter ‘**admin@???.???**’ into the ‘**Email address of administrator**’ text box, and then click ‘**Next**’.
+1. The setup wizard automatically detects Java Virtual Machine (VM) Path. 
+   * If not, it means that JVM is not installed in your computer so please click ‘**Cancel**’ button and install a JVM through the following link, [https://www.java.com/en/download/](https://www.java.com/en/download/).
+   * After installing the VM, click ‘Next’.
+1. Leave the default value ‘*****’ in the ‘**Host with Read access**’ text box, and enter ‘**???.???.???**’ into the ‘**Host with Write access**’ text box. Enter ‘**???.???.???.???**’ into the ‘**The Host with Administrator access**’ text box after deleting ‘$(IP_ADDRESS’ and then click ‘**Next**’.
+1. Choose ‘**No**’ for the question ‘**Enable VM Universe**’ and click ‘**Next**’.
+1. Choose ‘**No**’ for the question ‘**Enable HDFS Support**’ and click ‘**Next**’.
+1. Set a destination folder. The default folder is ‘**c:\condor\**’ or ‘**c:\Program Files\condor\**’ but you can change it into any folder you want. Click ‘**Next**’.
+1. Click ‘**Install**’ Button.
+1. The setup wizard installs a HTCondor software in your machine so please wait a few minutes. 
+1. When the installation is completed, it goes to next step automatically.
+1. Click ‘**Finish**’ Button to exist the Setup Wizard.
+1. After installation, you have to restart your computer.
+   * If you have unsaved programs such as _Word_, _Excel_, or _research programs_, you should save it before restarting your machine. If you are ready, click ‘**Yes**’ to restart your computer.
