@@ -47,7 +47,6 @@ meaning the connection to the XMPP server is encrypted but
 1. Double-click on "_start.bat_" file whenever you want to run SocialVPN and
    then two command shell windows will show up showing that it is running.
     [[6.jpg]]
-  
     * _fpr_ is the X509 fingerprint of the local user
     * _ip4_ is the IPv4 address of the local user
     * _ip6_ is the IPv6 address of the local user
@@ -59,12 +58,10 @@ meaning the connection to the XMPP server is encrypted but
     connecting to XMPP server and becoming ONLINE. If you do not see this 
     message, that means that you have not properly connected.
 
-1. Run socialvpn on another machine using same credentials and they will
+2. Run socialvpn on another machine using same credentials and they will
    connect with each other.
-
-    By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
+   By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
 
 ***
-
 ### Close SocialVPN software
 1. Close two shell windows.
