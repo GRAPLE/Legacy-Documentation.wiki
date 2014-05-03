@@ -10,7 +10,9 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
 1. Install [Python 2.7 for Windows](http://www.python.org/ftp/python/2.7.5/python-2.7.5.msi).
 2. Install [tap-installer from OpenVPN](http://swupdate.openvpn.org/community/releases/tap-windows-9.9.2_3.exe).
 3. Rename the newly installed tap-device to '**ipop**'.
+
     [[1.jpg]]
+
     [[2.jpg]]
 
 ***
@@ -36,6 +38,7 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
     }
     ```
 4. Right-click on '**setup-interface.bat**' file, and click on '**Run as administrator**'.
+
     [[3.jpg]]
 
 ***
@@ -52,12 +55,9 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
 
     [[7.jpg]]
 
-    The last 5 lines are the most important lines because they show the node
-    connecting to XMPP server and becoming ONLINE. If you do not see this 
-    message, that means that you have not properly connected.
+    The last 5 lines are the most important lines because they show the node connecting to XMPP server and becoming ONLINE. If you do not see this message, that means that you have not properly connected.
 
-2. Run socialvpn on another machine using same credentials and they will connect with each other.
-   By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
+2. Run socialvpn on another machine using same credentials and they will connect with each other. By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
 
 ***
 ### Close SocialVPN software
