@@ -30,8 +30,8 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
 
     ```bash
     {
-        "xmpp_username": "username@gmail.com",
-        "xmpp_password": "enter-password-here",
+        "xmpp_username": "yourusername@gmail.com",
+        "xmpp_password": "enter-your-password-here",
         "xmpp_host": "???.???.???",
         "ip4": "172.31.0.100",
         "ip4_mask": 24,
