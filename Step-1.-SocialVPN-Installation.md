@@ -5,32 +5,26 @@ currently uses SChannel for Windows which does not have DTLS support
 meaning the connection to the XMPP server is encrypted but
 **the P2P VPN connections are not encrypted**.
 
-## Install dependencies
+***
+
+### Preparation
 
 1. Install [MS Visual C++ Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
-
 1. Install [Python 2.7 for Windows](http://www.python.org/ftp/python/2.7.5/python-2.7.5.msi).
-
 2. Install [tap-installer from OpenVPN](http://swupdate.openvpn.org/community/releases/tap-windows-9.9.2_3.exe).
-
 3. Rename the newly installed tap-device to "_ipop_".
-
     [[1.jpg]]
-
     [[2.jpg]]
 
-## Install binaries
+***
+
+### Install SocialVPN 
 
 1. [Download SocialVPN for Windows](http://goo.gl/t7HxnU).
-
 2. Extract "ipop-14.01.1-x86_32_win7".
-
-3. Right-click "_config.txt_" file and click on "_Edit_". Update with your
-   XMPP service credential.  For SocialVPN, you
-   don't have to change the *ip4* address.
+3. Right-click "_config.txt_" file and click on "_Edit_". Update with your XMPP service credential. For SocialVPN, you don't have to change the *ip4* address.
 
     <Example>
-
     [[5.jpg]]
 
     ```bash
@@ -44,13 +38,11 @@ meaning the connection to the XMPP server is encrypted but
         "controller_logging": "DEBUG"
     }
     ```
-
-
 4. Right-click on "_setup-interface.bat_" file, and click on
     "_Run as administrator_".
-
     [[3.jpg]]
 
+***
 
 ## Run SocialVPN
 
@@ -75,6 +67,8 @@ meaning the connection to the XMPP server is encrypted but
    connect with each other.
 
     By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
+
+***
 
 ### Close SocialVPN software
 1. Close two shell windows.
