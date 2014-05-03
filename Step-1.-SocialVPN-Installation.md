@@ -17,7 +17,7 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
 
 ### Install SocialVPN 
 
-1. [Download SocialVPN for Windows](http://goo.gl/t7HxnU).
+1. Download SocialVPN for Windows by clicking this link, [http://goo.gl/t7HxnU](http://goo.gl/t7HxnU).
 2. Extract '**ipop-14.01.1-x86_32_win7**'.
 3. Right-click '**config.txt**' file and click on '**Edit**'. Update with your XMPP service credential. For SocialVPN, you don't have to change the *ip4* address.
 
@@ -51,6 +51,7 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
     * _type_ means this is a local state message
 
     [[7.jpg]]
+
     The last 5 lines are the most important lines because they show the node
     connecting to XMPP server and becoming ONLINE. If you do not see this 
     message, that means that you have not properly connected.
