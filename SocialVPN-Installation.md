@@ -1,3 +1,5 @@
+_Will be modified with actual XMPP information soon_
+
 _Disclaimer: currently the Windows port should be consider a demonstration - it tunnels IP, but lacks a key feature (DTLS encryption support) and it is not as stable as the Linux port which is our primary target. If you are a Windows expert who would like to help with hardening this version, please contact us!_
  
 This has been tested on Windows 7 (32bit and 64bit). The libjingle library currently uses SChannel for Windows which does not have DTLS support meaning the connection to the XMPP server is encrypted but **the P2P VPN connections are not encrypted**.
@@ -30,7 +32,7 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
     {
         "xmpp_username": "username@gmail.com",
         "xmpp_password": "enter-password-here",
-        "xmpp_host": "talk.google.com",
+        "xmpp_host": "???.???.???",
         "ip4": "172.31.0.100",
         "ip4_mask": 24,
         "tincan_logging": 0,
@@ -57,7 +59,7 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
 
     The last 5 lines are the most important lines because they show the node connecting to XMPP server and becoming ONLINE. If you do not see this message, that means that you have not properly connected.
 
-2. Run socialvpn on another machine using same credentials and they will connect with each other. By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
+2. Run SocialVPN on another machine using same credentials and they will connect with each other. By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
 
 ***
 ### Close SocialVPN software
