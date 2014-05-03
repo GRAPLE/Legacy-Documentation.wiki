@@ -1,4 +1,4 @@
-### Condor Software Download 
+### Software Download 
 1. Go to [http://research.cs.wisc.edu/htcondor/downloads/](http://research.cs.wisc.edu/htcondor/downloads/), and download the most current stable version as shown below. 
 1. Check the file '**condor-8.0.6-225363-Windows-x86.msi**' 
 1. Scroll down and fill out the required form
