@@ -43,8 +43,7 @@ meaning the connection to the XMPP server is encrypted but
 
 ***
 
-## Run SocialVPN
-
+### Run SocialVPN
 1. Double-click on "_start.bat_" file whenever you want to run SocialVPN and
    then two command shell windows will show up showing that it is running.
     [[6.jpg]]
