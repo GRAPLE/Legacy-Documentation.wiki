@@ -1,4 +1,4 @@
-# Condor Software Download 
+### Condor Software Download 
 1. Go to [http://research.cs.wisc.edu/htcondor/downloads/](http://research.cs.wisc.edu/htcondor/downloads/), and download the most current stable version as shown below. 
 1. Check the file '**condor-8.0.6-225363-Windows-x86.msi**' 
 1. Scroll down and fill out the required form
@@ -12,8 +12,7 @@
    * Else, please contact your IT staff to figure out a problem. 
 
 ***
-
-# Installation through Installation Wizard
+### Installation through Installation Wizard
 1. Find the downloaded installation file ‘**condor-8.0.6-225363-Windows-x86l.msi**’ in your ‘**Download**’ folder. 
 1. Double-click  the file.
    * Depending on your computer setting, a ‘security warning dialog’ window may be popped up as follows and click the ‘**Run**’ Button. 
@@ -26,7 +25,7 @@
 1. The setup wizard automatically detects Java Virtual Machine (VM) Path. 
    * If not, it means that JVM is not installed in your computer so please click ‘**Cancel**’ button and install a JVM through the following link, [https://www.java.com/en/download/](https://www.java.com/en/download/).
    * After installing the VM, click ‘Next’.
-1. Leave the default value ‘*****’ in the ‘**Host with Read access**’ text box, and enter ‘**???.???.???**’ into the ‘**Host with Write access**’ text box. Enter ‘**???.???.???.???**’ into the ‘**The Host with Administrator access**’ text box after deleting ‘$(IP_ADDRESS’ and then click ‘**Next**’.
+1. Leave the default value ‘*****’ in the ‘**Host with Read access**’ text box, and enter ‘**???.???.???**’ into the ‘**Host with Write access**’ text box. Enter ‘**???.???.???.???**’ into the ‘**The Host with Administrator access**’ text box after deleting ‘**$(IP_ADDRESS**’ and then click ‘**Next**’.
 1. Choose ‘**No**’ for the question ‘**Enable VM Universe**’ and click ‘**Next**’.
 1. Choose ‘**No**’ for the question ‘**Enable HDFS Support**’ and click ‘**Next**’.
 1. Set a destination folder. The default folder is ‘**c:\condor\**’ or ‘**c:\Program Files\condor\**’ but you can change it into any folder you want. Click ‘**Next**’.
