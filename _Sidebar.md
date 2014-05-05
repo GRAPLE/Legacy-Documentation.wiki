@@ -1,5 +1,5 @@
 * **Installation**
-    * [[HTCondor Installation|Condor-Installation]]
+    * [[HTCondor Installation|HTCondor-Installation]]
     * [[GroupVPN Installation|GroupVPN-Installation]]
 
 * **Simulation examples**
