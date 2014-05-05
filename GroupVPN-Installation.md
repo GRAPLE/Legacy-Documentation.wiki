@@ -22,38 +22,25 @@ meaning the connection to the XMPP server is encrypted but
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-2.jpg)
 
     
-### Install SocialVPN software
+### Install GroupVPN
 
-1. [Download SocialVPN for Windows](http://goo.gl/t7HxnU).
+1. [Download GroupVPN for Windows](http://goo.gl/t7HxnU).
 
 2. Extract '**ipop-14.01.1-x86_32_win7**'.
 
-3. Right-click '**config.txt**' file and click on '**Edit**'. Update with your XMPP service credential. For SocialVPN, you don't have to change the *ip4* address.
+3. Right-click '**config.txt**' file and click on '**Edit**'. Update with your XMPP service credential. Each peer that participates in a GroupVPN must be assigned a unique static IPv4 address. On each node this must be set. In the '**config.txt**', set the '**ip4**' value to the same address you assigned to the ipop adapter for the current node. You can also set your XMPP username and password at this point and save the changes made to both files.
 
     <Example>
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-5.jpg)
     
-    ```bash
-    {
-        "xmpp_username": "yourusername@gmail.com",
-        "xmpp_password": "enter-your-password-here",
-        "xmpp_host": "???.???.???",
-        "ip4": "???.??.?.???",
-        "ip4_mask": 24,
-        "tincan_logging": 0,
-        "controller_logging": "DEBUG"
-    }
-    ```
-
-
-4. Right-click on '**setup-interface.bat**' file, and click on '**Run as administrator**'.
+ 4. Right-click on '**setup-interface.bat**' file, and click on '**Run as administrator**'.
 
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-3.jpg)
     
 
 ### Run SocialVPN
 
-1. Double-click on '**start.bat**' file whenever you want to run SocialVPN and then two command shell windows will show up showing that it is running.
+1. Double-click on '**start_gvpn.bat**' file whenever you want to run GroupVPN and then two command shell windows will show up showing that it is running.
 
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-6.jpg)
     * _fpr_ is the X509 fingerprint of the local user
@@ -66,9 +53,9 @@ meaning the connection to the XMPP server is encrypted but
     
     The last 5 lines are the most important lines because they show the node connecting to XMPP server and becoming ONLINE. If you do not see this message, that means that you have not properly connected.
 
-2. Run socialvpn on another machine using same credentials and they will connect with each other.
+2. Run GroupVPN on another machine using same credentials and they will connect with each other.
 
     By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
 
-### Close SocialVPN software
+### Close GroupVPN software
 1. Close two shell windows.
