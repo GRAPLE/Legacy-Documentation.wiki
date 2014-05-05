@@ -22,7 +22,7 @@ _!! Will be modified with actual configurations soon !!_
    * Else, please contact your IT staff to figure out a problem. 
 
 ***
-### Installation through Installation Wizard
+### HTCondor Installation through Installation Wizard
 1. Find the downloaded installation file ‘**condor-8.0.6-225363-Windows-x86l.msi**’ in your ‘**Download**’ folder and double-click  the file.
    * Depending on your computer setting, a ‘security warning dialog’ window may be popped up as follows and click the ‘**Run**’ Button. 
 
