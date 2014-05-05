@@ -13,10 +13,9 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
 2. Install [tap-installer from OpenVPN](http://swupdate.openvpn.org/community/releases/tap-windows-9.9.2_3.exe).
 3. Rename the newly installed tap-device to '**ipop**'.
 
+   k
 
-
-    [[2.jpg]]
-
+   k
 ***
 
 ### Install SocialVPN 
@@ -26,7 +25,7 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
 3. Right-click '**config.txt**' file and click on '**Edit**'. Update with your XMPP service credential. For SocialVPN, you don't have to change the *ip4* address.
 
     <Example>
-    [[5.jpg]]
+   k
 
     ```bash
     {
@@ -41,21 +40,21 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
     ```
 4. Right-click on '**setup-interface.bat**' file, and click on '**Run as administrator**'.
 
-    [[3.jpg]]
+   k
 
 ***
 
 ### Run SocialVPN
 1. Double-click on '**start.bat**' file whenever you want to run SocialVPN and then two command shell windows will show up showing that it is running.
 
-    [[6.jpg]]
+   k
     * _fpr_ is the X509 fingerprint of the local user
     * _ip4_ is the IPv4 address of the local user
     * _ip6_ is the IPv6 address of the local user
     * _uid_ is the uid of the local user
     * _type_ means this is a local state message
 
-    [[7.jpg]]
+   k
 
     The last 5 lines are the most important lines because they show the node connecting to XMPP server and becoming ONLINE. If you do not see this message, that means that you have not properly connected.
 
