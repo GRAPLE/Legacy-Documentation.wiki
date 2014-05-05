@@ -1,4 +1,4 @@
-_Will be modified with actual configurations soon._ 
+_!! Will be modified with actual configurations soon !!_ 
 
 ### Software Download 
 1. Go to [http://research.cs.wisc.edu/htcondor/downloads/](http://research.cs.wisc.edu/htcondor/downloads/), and download the most current stable version as shown below. 
