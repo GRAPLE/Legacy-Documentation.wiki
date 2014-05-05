@@ -50,7 +50,7 @@ meaning the connection to the XMPP server is encrypted but
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-3.jpg)
     
 
-### Run SocialVPN
+### Run GroupVPN
 
 1. Double-click on '**start_gvpn.bat**' file whenever you want to run GroupVPN and then two command shell windows will show up showing that it is running.
 
