@@ -17,7 +17,9 @@ meaning the connection to the XMPP server is encrypted but
 
 ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-1.jpg)
     
-![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-2.jpg)
+
+2
+
     
 ## Install binaries
 
@@ -30,7 +32,7 @@ meaning the connection to the XMPP server is encrypted but
    don't have to change the *ip4* address.
 
     <Example>
-![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-5.jpg)
+5
     
     ```bash
     {
@@ -48,7 +50,7 @@ meaning the connection to the XMPP server is encrypted but
 4. Right-click on "_setup-interface.bat_" file, and click on
     "_Run as administrator_".
 
-![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-3.jpg)
+3
     
 
 ## Run SocialVPN
@@ -56,7 +58,7 @@ meaning the connection to the XMPP server is encrypted but
 1. Double-click on "_start.bat_" file whenever you want to run SocialVPN and
    then two command shell windows will show up showing that it is running.
 
- ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-6.jpg)   
+6  
     
     * _fpr_ is the X509 fingerprint of the local user
     * _ip4_ is the IPv4 address of the local user
@@ -64,7 +66,7 @@ meaning the connection to the XMPP server is encrypted but
     * _uid_ is the uid of the local user
     * _type_ means this is a local state message
 
-  ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-7.jpg)  
+7
 
     The last 5 lines are the most important lines because they show the node
     connecting to XMPP server and becoming ONLINE. If you do not see this 
