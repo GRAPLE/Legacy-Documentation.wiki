@@ -13,7 +13,7 @@ This has been tested on Windows 7 (32bit and 64bit). The libjingle library curre
 2. Install [tap-installer from OpenVPN](http://swupdate.openvpn.org/community/releases/tap-windows-9.9.2_3.exe).
 3. Rename the newly installed tap-device to '**ipop**'.
 
-    [[1.jpg]]
+
 
     [[2.jpg]]
 
