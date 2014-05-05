@@ -7,7 +7,7 @@ currently uses SChannel for Windows which does not have DTLS support
 meaning the connection to the XMPP server is encrypted but
 **the P2P VPN connections are not encrypted**.
 
-## Preparation: Installation of dependencies
+### Preparation: Installation of dependencies
 
 1. Install [MS Visual C++ Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
 
@@ -22,7 +22,7 @@ meaning the connection to the XMPP server is encrypted but
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-2.jpg)
 
     
-## Install SocialVPN software
+### Install SocialVPN software
 
 1. [Download SocialVPN for Windows](http://goo.gl/t7HxnU).
 
@@ -51,7 +51,7 @@ meaning the connection to the XMPP server is encrypted but
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-3.jpg)
     
 
-## Run SocialVPN
+### Run SocialVPN
 
 1. Double-click on '**start.bat**' file whenever you want to run SocialVPN and then two command shell windows will show up showing that it is running.
 
