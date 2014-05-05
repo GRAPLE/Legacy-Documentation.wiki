@@ -1,3 +1,5 @@
+_!! Will be updated with actual configuration soon!!_
+
 _Disclaimer: currently the Windows port should be consider a demonstration - it tunnels IP, but lacks a key feature (DTLS encryption support) and it is not as stable as the Linux port which is our primary target. If you are a Windows expert who would like to help with hardening this version, please contact us!_
  
 This has been tested on Windows 7 (32bit and 64bit). The libjingle library
