@@ -1,6 +1,6 @@
 * **Installation**
-    * [[Condor Installation|Condor-Installation]]
-    * [[SocialVPN Installation|SocialVPN-Installation]]
+    * [[HTCondor Installation|Condor-Installation]]
+    * [[GroupVPN Installation|SocialVPN-Installation]]
 
 * **Simulation examples**
     * [[Running Condor on SocialVPN|Running-Condor-on-SocialVPN]]
