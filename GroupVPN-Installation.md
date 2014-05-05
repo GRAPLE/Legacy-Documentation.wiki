@@ -32,6 +32,18 @@ meaning the connection to the XMPP server is encrypted but
 
     <Example>
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-5.jpg)
+   
+    ```bash
+    {
+        "xmpp_username": "yourxmppusername@gmail.com",
+        "xmpp_password": "enter-your-xmpp-password-here",
+        "xmpp_host": "???.???.???",
+        "ip4": "???.???.???.???",
+        "ip4_mask": 24,
+        "tincan_logging": 0,
+        "controller_logging": "DEBUG"
+    }
+    ```
     
  4. Right-click on '**setup-interface.bat**' file, and click on '**Run as administrator**'.
 
