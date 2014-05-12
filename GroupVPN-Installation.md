@@ -7,6 +7,8 @@ currently uses SChannel for Windows which does not have DTLS support
 meaning the connection to the XMPP server is encrypted but
 **the P2P VPN connections are not encrypted**.
 
+***
+
 ### Preparation: Installation of dependencies
 
 1. Install [MS Visual C++ Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
@@ -21,6 +23,8 @@ meaning the connection to the XMPP server is encrypted but
     
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-2.jpg)
 
+
+***
     
 ### Install GroupVPN
 
@@ -50,6 +54,8 @@ meaning the connection to the XMPP server is encrypted but
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-3.jpg)
     
 
+***
+
 ### Run GroupVPN
 
 1. Double-click on '**start_gvpn.bat**' file whenever you want to run GroupVPN and then two command shell windows will show up showing that it is running.
@@ -68,6 +74,8 @@ meaning the connection to the XMPP server is encrypted but
 2. Run GroupVPN on another machine using same credentials and they will connect with each other.
 
     By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
+
+***
 
 ### Close GroupVPN software
 1. Close two shell windows.
