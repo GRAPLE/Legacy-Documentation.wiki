@@ -1,8 +1,8 @@
-1. Download the '[condor_mendota.zip](http://acis.ufl.edu/~younajung/HTCondor/example/mendota/)' file. 
+Download the 'condor_mendota.zip' file from this link: [condor_mendota.zip](http://acis.ufl.edu/~younajung/HTCondor/example/mendota/) 
     
-1. Unzip the file and open the 'condor_mendota' folder.  
+Unzip the file and open the 'condor_mendota' folder.  
 
-    ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-2.png)
+    ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/m1.png)
 
     * HTCondor Configuration and Submission Batch Files 
         * HTCondor configuration file for lake Mendota simulation: _condor_mendota.config_
@@ -37,6 +37,8 @@
     * Mendota-related GLM Configuration Files 
         * GLM configuration file: _glm.nml_
 
+              ! Please see the comments in 'glm.nml' if you want to know the details about parameters.
+
               ```bash
               &glm_setup
               sim_name = 'Mendota_AED_default'
@@ -70,8 +72,10 @@
               bsn_len    = 3.9581e+07
               bsn_wid    = 1.9791e+07
               bsn_vals   = 15
-              H = 375.00640,376.79166,378.57691,380.36217,382.14743,383.93269,385.71794,387.50320,389.28846,391.07371,392.85897,394.64423, 396.42949,398.21474,400.00000
-              A = 0.00000,2827.22639,5654.45279,8481.67918,11308.90558,14136.13197,16963.35837,19790.58476,22617.81116,25445.03755,28272.26395,31099.49034, 33926.71674,36753.94313,39581.16952
+              H = 375.00640,376.79166,378.57691,380.36217,382.14743,383.93269,385.71794,387.50320,
+                  389.28846,391.07371,392.85897,394.64423, 396.42949,398.21474,400.00000
+              A = 0.00000,2827.22639,5654.45279,8481.67918,11308.90558,14136.13197,16963.35837,19790.58476,
+                  22617.81116,25445.03755,28272.26395,31099.49034, 33926.71674,36753.94313,39581.16952
               /
               &time
               timefmt = 2
@@ -89,7 +93,11 @@
               csv_point_fname = 'WQ_'
               csv_point_at = 1.0, 2.0,
               csv_point_nvars = 16
-              csv_point_vars = 'temp', 'salt', 'aed_oxygen_oxy', 'aed_silica_rsi','aed_nitrogen_amm', 'aed_nitrogen_nit', 'aed_phosphorus_frp','aed_organic_matter_don', 'aed_organic_matter_pon', 'aed_organic_matter_dop', 'aed_organic_matter_pop', 'aed_organic_matter_doc', 'aed_organic_matter_poc', 'aed_phytoplankton_green', 'aed_phytoplankton_crypto', 'aed_phytoplankton_diatom'
+              csv_point_vars = 'temp', 'salt', 'aed_oxygen_oxy', 'aed_silica_rsi','aed_nitrogen_amm', 
+              'aed_nitrogen_nit', 'aed_phosphorus_frp','aed_organic_matter_don', 'aed_organic_matter_pon', 
+              'aed_organic_matter_dop', 'aed_organic_matter_pop', 'aed_organic_matter_doc', 
+              'aed_organic_matter_poc', 'aed_phytoplankton_green', 'aed_phytoplankton_crypto', 
+              'aed_phytoplankton_diatom'
               csv_lake_fname = 'lake'
               /
               &init_profiles
@@ -113,8 +121,7 @@
 					409.6586, 397.1690, 396.3364, 417.1524, 418.8177, 416.3197
 					396.875, 393.750, 396.875, 412.500, 425.000, 425.000
 					190.1337, 181.9444, 180.8763, 190.8458, 186.2171, 185.8610
-		
-              /
+	      /
               &meteorology
               met_sw     = .true.
               lw_type    = 'LW_IN'
@@ -158,11 +165,11 @@
         * Inflow input files: _Mendota_pheasant.csv_, _Mendota_springharbor.csv_, _Mendota_yahara.csv
         * Outflow input file: _outflow.csv_
 
-1. Double-click on _condor_mendota_submit.bat_ to submit a GLM simulation for lake Mendota into the HTCondor server. 
+Double-click on **_condor_mendota_submit.bat_** to submit a Mendota simulation into the HTCondor server. 
 
-1. After few seconds, you can find output files in the 'condor_mendota' folder. 
-    ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-2.png)
+After few seconds, the simulation will be finished and you can find output files in the 'condor_mendota' folder. 
 
+    ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/m2.png)
     * NETCDF file: _output.nc_
     * Lake properties: _lake.csv_    
     * Time series output for a selected depth: _WQ_1.csv_ and _WQ_2.csv_
