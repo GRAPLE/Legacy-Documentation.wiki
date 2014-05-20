@@ -1,6 +1,6 @@
-Download the 'condor_mendota.zip' file from this link: [condor_mendota.zip](http://acis.ufl.edu/~younajung/HTCondor/example/mendota/) 
+1. Download the 'condor_mendota.zip' file from this link: [condor_mendota.zip](http://acis.ufl.edu/~younajung/HTCondor/example/mendota/) 
     
-Unzip the file and open the 'condor_mendota' folder.  
+1. Unzip the file and open the 'condor_mendota' folder.  
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/m1.png)
 
@@ -165,9 +165,9 @@ Unzip the file and open the 'condor_mendota' folder.
         * Inflow input files: _Mendota_pheasant.csv_, _Mendota_springharbor.csv_, _Mendota_yahara.csv
         * Outflow input file: _outflow.csv_
 
-Double-click on **_condor_mendota_submit.bat_** to submit a Mendota simulation into the HTCondor server. 
+1. Double-click on **_condor_mendota_submit.bat_** to submit a Mendota simulation into the HTCondor server. 
 
-After few seconds, the simulation will be finished and you can find output files in the 'condor_mendota' folder. 
+1. After few seconds, the simulation will be finished and you can find output files in the 'condor_mendota' folder. 
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/m2.png)
     * NETCDF file: _output.nc_
