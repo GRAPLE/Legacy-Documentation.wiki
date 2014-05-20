@@ -3,5 +3,5 @@
     * [[GroupVPN Installation|GroupVPN-Installation]]
 
 * **Simulation examples**
-    * [[Running HTCondor on GroupVPN|Running-HTCondor-on-GroupVPN]]
+    * [[Submit a GLM simulation for lake Mendota|Submit a GLM simulation for lake Mendota]]
     * [[Placeholder2|Placeholder2]]
