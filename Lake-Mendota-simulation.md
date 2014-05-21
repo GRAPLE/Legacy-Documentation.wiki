@@ -16,12 +16,14 @@ This document guides you through the process of running an example GLM model sim
         * GLM simulation execution file: _glm.exe_
         * GLM dll files: _hdf5_hldll.dll_, _hdf5dll.dll_, _libmmd.dll_, _libmmd.dll_, _svml_dispmd.dll_, _szip.dll_, _zlib1.dll_
     * Mendota-related GLM Configuration Files 
+
       (You have to modify these configuration files for your own simulation.)
         * GLM configuration file: _glm.nml_ (Please see APPENDIX C for details)
         * GLM parameters file: _fabm.nml_
         * GLM plots file: _plots.nml_
         * Specialist AED module parameter files: _aed_phyto_pars.nml_, _aed_zoop_pars.nml_
     * Mendota-related Input Files 
+
       (You have to modify these input files for your own simulation.)
         * Meteorology input file: _Mendota_hourly.csv_
         * Inflow input files: _Mendota_pheasant.csv_, _Mendota_springharbor.csv_, _Mendota_yahara.csv
