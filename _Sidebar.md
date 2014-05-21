@@ -3,5 +3,5 @@
     * [[GroupVPN Installation|GroupVPN-Installation]]
 
 * **Simulation examples**
-    * [[Lake Mendota simulation|Lake Mendota simulation]]
+    * [[Lake Mendota Simulation|Lake Mendota Simulation]]
     * [[Placeholder2|Placeholder2]]
