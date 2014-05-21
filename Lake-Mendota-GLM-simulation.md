@@ -1,3 +1,8 @@
+This document guides you through the process of running an example GLM model simulation using HTCondor and the Mendota lake model. The steps outlined here will help guide you in creating your own setup to run simulations using the HTCondor pool.
+
+
+***
+
 1. Download the 'condor_mendota.zip' file from this link: [condor_mendota.zip](http://acis.ufl.edu/~younajung/HTCondor/example/mendota/) 
     
 1. Unzip the file and open the 'condor_mendota' folder.  
