@@ -5,7 +5,40 @@
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/m1.png)
 
     * HTCondor Configuration and Submission Batch Files 
-        * HTCondor configuration file for lake Mendota simulation: _condor_mendota.config_
+        * HTCondor configuration file for lake Mendota simulation: _condor_mendota.config_ (See APPENDIX A for details)
+        * HTCondor job submission batch file: _condor_mendota_submit.bat_ (See APPENDIX B for details) 
+    * GLM Application Files 
+        * GLM simulation execution file: _glm.exe_
+        * GLM dll files: _hdf5_hldll.dll_, _hdf5dll.dll_, _libmmd.dll_, _libmmd.dll_, _svml_dispmd.dll_, _szip.dll_, _zlib1.dll_
+    * Mendota-related GLM Configuration Files 
+        * GLM configuration file: _glm.nml_ (Please see APPENDIX C for details)
+        * GLM parameters file: _fabm.nml_
+        * GLM plots file: _plots.nml_
+        * Specialist AED module parameter files: _aed_phyto_pars.nml_, _aed_zoop_pars.nml_
+    * Mendota-related Input Files 
+        * Meteorology input file: _Mendota_hourly.csv_
+        * Inflow input files: _Mendota_pheasant.csv_, _Mendota_springharbor.csv_, _Mendota_yahara.csv
+        * Outflow input file: _outflow.csv_
+
+1. Double-click on **_condor_mendota_submit.bat_** to submit a Mendota simulation into the HTCondor server.
+
+     !! If you see an error message like "No credential stored for username@machinename", 
+
+        1) Type the following condor command 'condor_store_cred add' and enter your Windows password. 
+           This procedure is to add a Windows user (You) to a HTCondor server.  
+        2) Then, double-click on 'condor_mendota_submit.bat'.  
+
+1. After few seconds, the simulation will be finished and you can find output files in the 'condor_mendota' folder. 
+
+    ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/m2.png)
+    * NETCDF file: _output.nc_
+    * Lake properties: _lake.csv_    
+    * Time series output for a selected depth: _WQ_1.csv_ and _WQ_2.csv_
+    * Error and log files: _mendota.0.err_
+
+
+***
+### APPENDIX A. _condor_mendota.config_
 
               ```bash
               executable=glm.exe
@@ -30,14 +63,14 @@
               condor_submit condor_mendota.config
               pause
               ```
+### APPENDIX B. _condor_mendota_submit.bat_
+ 
+              ```bash
+              condor_submit condor_mendota.config
+              pause
+              ```
 
-    * GLM Application Files 
-        * GLM simulation execution file: _glm.exe_
-        * GLM dll files: _hdf5_hldll.dll_, _hdf5dll.dll_, _libmmd.dll_, _libmmd.dll_, _svml_dispmd.dll_, _szip.dll_, _zlib1.dll_
-    * Mendota-related GLM Configuration Files 
-        * GLM configuration file: _glm.nml_
-
-              ! Please see the comments in 'glm.nml' if you want to know the details about parameters.
+### APPENDIX C. _glm.nml_
 
               ```bash
               &glm_setup
@@ -157,26 +190,4 @@
               /
               ```
 
-        * GLM parameters file: _fabm.nml_
-        * GLM plots file: _plots.nml_
-        * Specialist AED module parameter files: _aed_phyto_pars.nml_, _aed_zoop_pars.nml_
-    * Mendota-related Input Files 
-        * Meteorology input file: _Mendota_hourly.csv_
-        * Inflow input files: _Mendota_pheasant.csv_, _Mendota_springharbor.csv_, _Mendota_yahara.csv
-        * Outflow input file: _outflow.csv_
-
-1. Double-click on **_condor_mendota_submit.bat_** to submit a Mendota simulation into the HTCondor server.
-
-     !! If you see an error message like "No credential stored for username@machinename", 
-
-        1) Type the following condor command 'condor_store_cred add' and enter your Windows password. 
-           This procedure is to add a Windows user (You) to a HTCondor server.  
-        2) Then, double-click on 'condor_mendota_submit.bat'.  
-
-1. After few seconds, the simulation will be finished and you can find output files in the 'condor_mendota' folder. 
-
-    ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/m2.png)
-    * NETCDF file: _output.nc_
-    * Lake properties: _lake.csv_    
-    * Time series output for a selected depth: _WQ_1.csv_ and _WQ_2.csv_
-    * Error and log files: _mendota.0.err_
+***
