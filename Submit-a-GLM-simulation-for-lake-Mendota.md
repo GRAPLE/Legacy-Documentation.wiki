@@ -165,7 +165,13 @@
         * Inflow input files: _Mendota_pheasant.csv_, _Mendota_springharbor.csv_, _Mendota_yahara.csv
         * Outflow input file: _outflow.csv_
 
-1. Double-click on **_condor_mendota_submit.bat_** to submit a Mendota simulation into the HTCondor server. 
+1. Double-click on **_condor_mendota_submit.bat_** to submit a Mendota simulation into the HTCondor server.
+
+     !! If you see an error message like "No credential stored for username@machinename", 
+
+        1) Type the following condor command 'condor_store_cred add' and enter your Windows password. 
+           This procedure is to add a Windows user (You) to a HTCondor server.  
+        2) Then, double-click on 'condor_mendota_submit.bat'.  
 
 1. After few seconds, the simulation will be finished and you can find output files in the 'condor_mendota' folder. 
 
