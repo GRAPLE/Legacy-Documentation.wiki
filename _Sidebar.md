@@ -3,5 +3,5 @@
     * [[GroupVPN Installation|GroupVPN-Installation]]
 
 * **Simulation examples**
-    * [[Submit a GLM simulation for lake Mendota|Submit a GLM simulation for lake Mendota]]
+    * [[Lake Mendota GLM simulation|Lake Mendota GLM simulation]]
     * [[Placeholder2|Placeholder2]]
