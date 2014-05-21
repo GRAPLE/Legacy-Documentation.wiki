@@ -38,7 +38,7 @@
 
 
 ***
-### APPENDIX A. _condor_mendota.config_
+**APPENDIX A. _condor_mendota.config_**
 
               ```bash
               executable=glm.exe
@@ -63,14 +63,14 @@
               condor_submit condor_mendota.config
               pause
               ```
-### APPENDIX B. _condor_mendota_submit.bat_
+**APPENDIX B. _condor_mendota_submit.bat_**
  
               ```bash
               condor_submit condor_mendota.config
               pause
               ```
 
-### APPENDIX C. _glm.nml_
+**APPENDIX C. _glm.nml_**
 
               ```bash
               &glm_setup
