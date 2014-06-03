@@ -26,24 +26,13 @@ _!! Will be updated with actual configuration soon!!_
 
 2. Extract '**ipop-14.01.1-x86_32_win7**'.
 
-3. Right-click '**config.txt**' file and click on '**Edit**'. Update with your XMPP service credential. Each peer that participates in a GroupVPN must be assigned a unique static IPv4 address. On each node this must be set. In the '**config.txt**', set the '**ip4**' value to the same address you assigned to the ipop adapter for the current node. You can also set your XMPP username and password at this point and save the changes made to both files.
+3. You need a proper configuration file to join the GRAPLE IPOP overlay. To obtain this configuration file, please send an email to Ken Subratie (kcratie at gmail.com). Please include in your email your name, affiliation, and the number of computers you are going to connect to the GRAPLE resource pool.
 
-    <Example>
-    ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-5.jpg)
-   
-    ```bash
-    {
-        "xmpp_username": "yourxmppusername@gmail.com",
-        "xmpp_password": "enter-your-xmpp-password-here",
-        "xmpp_host": "???.???.???",
-        "ip4": "???.???.???.???",
-        "ip4_mask": 24,
-        "tincan_logging": 0,
-        "controller_logging": "DEBUG"
-    }
-    ```
+4. Wait to receive your configuration file by email before you proceed to the next step. 
+
+5. Copy the configuration file to the folder you extracted IPOP in step 2.
     
- 4. Right-click on '**setup-interface.bat**' file, and click on '**Run as administrator**'.
+6. Right-click on '**setup-interface.bat**' file, and click on '**Run as administrator**'.
 
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-3.jpg)
     
