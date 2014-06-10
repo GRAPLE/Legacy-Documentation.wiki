@@ -17,11 +17,14 @@ Figure 1. Overall architecture of HTCondor pool for GRAPLE. The pool consists of
 1. Preparation step 
 To run a GLM simulation job through HTCondor, each node must install GroupVPN controller, HTCondor program, and GLM program before proceeding. 
 
-	a. GroupVPN installation : [https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
+	a. GroupVPN installation : 
+           [https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
 
-	b. HTCondor installation : [https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
+	b. HTCondor installation : 
+           [https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
 
-	c. GLM for Windows installation : Go to the following link and enter your email address.                  Then you can download GLM software. [http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php](http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php)
+	c. GLM for Windows installation : 
+           Go to the following link and enter your email address. Then you can download GLM software. [http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php](http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php)
 
 1. Job submission step 
 
