@@ -7,7 +7,7 @@ Participants in the expedition are able to easily join a HTCondor high-throughpu
 
 ### Overall Architecture
 
-A HTCondor pool consisting of a server and nodes runs on an IP-over-P2P (IPOP) overlay network connecting up a server and all nodes securely. An example architecture of HTCondor pool is shown in Figure 1. A server is located in the University of Florida and nodes are distributed all around world: at Virginia Tech, University of Wisconsin, Center of Ecological Research in Japan, and University of Technology in Sydney. In each HTCondor node, a GroupVPN controller and a HTCondor program are installed. To run GLM simulations, GLM software is also installed in nodes.  
+A HTCondor pool consisting of a server and nodes runs on an IP-over-P2P (IPOP) overlay network connecting up a server and all nodes securely. An example architecture of HTCondor pool is shown in Figure 1. A server is located in the University of Florida and nodes are distributed all around world: at Virginia Tech, University of Wisconsin, A PRAGMA institute in Japan, and A GLEON institute in Australia. In each HTCondor node, a GroupVPN controller and a HTCondor program are installed. To run GLM simulations, GLM software is also installed in nodes.  
 
 ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview1.png)
 Figure 1. Overall architecture of HTCondor pool for GRAPLE. The pool consists of distributed resources connected by the IPOP GroupVPN overlay, and allows users to run batches of simulation jobs (e.g. GLM) across the distributed resources.
@@ -35,19 +35,21 @@ To run a GLM simulation job through HTCondor, each node must install GroupVPN co
  
 	c. Verification of results
 
-{|
-| ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview2.png)
-| ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview3.png)
-|-
-| a) A job submission to the server from UTS
-| b) node4 receives a list of available nodes, UW and You
-|-
-| ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview4.png)
-| ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview5.png)
-|-
-| c) UTS sends input files to UW and You
-| d) UTS receives GLM simulation results from UW and You
-|}
 
-Figure 2. Procedures for example job submission and results check
-a) A node at UTS submits a job description file to the server at UF, b) The server runs its matchmaker to find available nodes and then sends a list of nodes, c) After receiving a list, the UTS node sends job requests to two nodes, the UW node and you, d) Each node runs the requested GLM simulation and returns a result to the UTS node. 
+![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview2.png)
+
+   a) A job submission to the server from a GLEON institute in Australia
+
+![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview3.png)
+
+   b) The GLEON institute receives a list of available nodes, UW and You
+
+![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview4.png)
+
+   c) The GLEON institute sends input files to UW and You
+
+![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview5.png)
+
+   d) The GLEON institute receives GLM simulation results from UW and You
+
+Figure 2. Procedures for example job submission and results check. a) A node at UTS submits a job description file to the server at UF, b) The server runs its matchmaker to find available nodes and then sends a list of nodes, c) After receiving a list, the UTS node sends job requests to two nodes, the UW node and you, d) Each node runs the requested GLM simulation and returns a result to the UTS node. 
