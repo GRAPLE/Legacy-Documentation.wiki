@@ -19,22 +19,22 @@ Figure 1. Overall architecture of HTCondor pool for GRAPLE. The pool consists of
 
 To run a GLM simulation job through HTCondor, each node must install GroupVPN controller, HTCondor program, and GLM program before proceeding. 
 
-    a. [GroupVPN installation](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
+  a. [GroupVPN installation](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
 
-    b. [HTCondor installation](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
+  b. [HTCondor installation](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
 
-    c. [GLM for Windows installation](http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php). Click the link and enter your email address. Then you can download GLM software. 
+  c. [GLM for Windows installation](http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php). Click the link and enter your email address. Then you can download GLM software. 
 
 1. Job submission step
 
-    a. Creation of a job description file : Please refer an example job description file                  ‘_condor_mendota.config_’ 
+  a. Creation of a job description file : Please refer an example job description file                  ‘_condor_mendota.config_’ 
 
-    b. Job submission to the HTCondor server
+  b. Job submission to the HTCondor server
 
-       * Single job : Please refer [the example submission for single simulation of lake Mendota](https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation).
-       * Parametric sweep job
+     * Single job : Please refer [the example submission for single simulation of lake Mendota](https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation).
+     * Parametric sweep job
  
-    c. Verification of results
+  c. Verification of results
 
 
 ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview2.png)
