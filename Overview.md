@@ -35,22 +35,19 @@ To run a GLM simulation job through HTCondor, each node must install GroupVPN co
  
 	c. Verification of results
 
-
-![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview2.png)
-
-a) A job submission to the server from UTS
-
-![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview3.png)
-
-b) node4 receives a list of available nodes, UW and You
-
-![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview4.png)
-
-c) UTS sends input files to UW and You
-
-![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview5.png)
-
-d) UTS receives GLM simulation results from UW and You
+{|
+| ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview2.png)
+| ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview3.png)
+|-
+| a) A job submission to the server from UTS
+| b) node4 receives a list of available nodes, UW and You
+|-
+| ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview4.png)
+| ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview5.png)
+|-
+| c) UTS sends input files to UW and You
+| d) UTS receives GLM simulation results from UW and You
+|}
 
 Figure 2. Procedures for example job submission and results check
 a) A node at UTS submits a job description file to the server at UF, b) The server runs its matchmaker to find available nodes and then sends a list of nodes, c) After receiving a list, the UTS node sends job requests to two nodes, the UW node and you, d) Each node runs the requested GLM simulation and returns a result to the UTS node. 
