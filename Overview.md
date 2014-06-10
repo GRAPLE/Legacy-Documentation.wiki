@@ -17,23 +17,22 @@ Figure 1. Overall architecture of HTCondor pool for GRAPLE. The pool consists of
 1. Preparation step 
 To run a GLM simulation job through HTCondor, each node must install GroupVPN controller, HTCondor program, and GLM program before proceeding. 
 
-	a. GroupVPN installation : 
-                   https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation
-	b. HTCondor installation : 
-                   https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation
-	c. GLM for Windows installation : Go to the following link and enter your email address. 
-                  Then you can download GLM software. 
-                   http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php
+	a. GroupVPN installation : [https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
+
+	b. HTCondor installation : [https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
+
+	c. GLM for Windows installation : Go to the following link and enter your email address.                  Then you can download GLM software. [http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php](http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php)
 
 1. Job submission step 
 
-	a. Creation of a job description file : Please refer an example job description file
-                 ‘condor_mendota.config’ 
+	a. Creation of a job description file : Please refer an example job description file                  ‘_condor_mendota.config_’ 
+
 	b. Job submission to the HTCondor server
-		i) Single job : Please refer the example submission for single simulation of lake 
-                           Mendota described in 
-                           https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation
+
+		i) Single job : Please refer the example submission for single simulation of lake                         Mendota described in [https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation](https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation).
+
 		ii) Parametric sweep job
+
 	c. Verification of results
 
 
