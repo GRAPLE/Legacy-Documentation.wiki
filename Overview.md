@@ -31,9 +31,7 @@ To run a GLM simulation job through HTCondor, each node must install GroupVPN co
 	a. Creation of a job description file : Please refer an example job description file                  ‘_condor_mendota.config_’ 
 
 	b. Job submission to the HTCondor server
-
-                * Single job : Please refer the example submission for single simulation of lake                         Mendota described in [https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation](https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation).
-
+                * Single job : Please refer the example submission for single simulation of lake Mendota described in [https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation](https://github.com/GRAPLE/documentation/wiki/Lake-Mendota-simulation).
                 * Parametric sweep job
  
 	c. Verification of results
