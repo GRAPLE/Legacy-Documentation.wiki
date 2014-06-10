@@ -7,16 +7,16 @@ Participants in the expedition are able to easily join a HTCondor high-throughpu
 
 ### Overall Architecture
 
+A HTCondor pool consisting of a server and nodes runs on an IP-over-P2P (IPOP) overlay network connecting up a server and all nodes securely. An example architecture of HTCondor pool is shown in Figure 1. A server is located in the University of Florida and nodes are distributed all around world: at Virginia Tech, University of Wisconsin, Center of Ecological Research in Japan, and University of Technology in Sydney. In each HTCondor node, a GroupVPN controller and a HTCondor program are installed. To run GLM simulations, GLM software is also installed in nodes.  
 
 Figure 1. Overall architecture of HTCondor pool for GRAPLE. The pool consists of distributed resources connected by the IPOP GroupVPN overlay, and allows users to run batches of simulation jobs (e.g. GLM) across the distributed resources.
-
-A HTCondor pool consisting of a server and nodes runs on an IP-over-P2P (IPOP) overlay network connecting up a server and all nodes securely. An example architecture of HTCondor pool is shown in Figure 1. A server is located in the University of Florida and nodes are distributed all around world: at Virginia Tech, University of Wisconsin, Center of Ecological Research in Japan, and University of Technology in Sydney. In each HTCondor node, a GroupVPN controller and a HTCondor program are installed. To run GLM simulations, GLM software is also installed in nodes.  
 
 
 ### Procedure
 
 1. Preparation step 
 To run a GLM simulation job through HTCondor, each node must install GroupVPN controller, HTCondor program, and GLM program before proceeding. 
+
 	a. GroupVPN installation : 
                    https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation
 	b. HTCondor installation : 
@@ -24,7 +24,9 @@ To run a GLM simulation job through HTCondor, each node must install GroupVPN co
 	c. GLM for Windows installation : Go to the following link and enter your email address. 
                   Then you can download GLM software. 
                    http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php
+
 1. Job submission step 
+
 	a. Creation of a job description file : Please refer an example job description file
                  ‘condor_mendota.config’ 
 	b. Job submission to the HTCondor server
