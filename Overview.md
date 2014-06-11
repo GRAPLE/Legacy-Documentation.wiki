@@ -7,7 +7,9 @@ Participants in the expedition are able to easily join a HTCondor high-throughpu
 
 ### Overall Architecture
 
-A HTCondor pool consisting of a server and nodes runs on an IP-over-P2P (IPOP) overlay network connecting up a server and all nodes securely. An example architecture of HTCondor pool is shown in Figure 1. A server is located in the University of Florida and nodes are distributed all around world: at Virginia Tech, University of Wisconsin, A PRAGMA institute in Japan, and A GLEON institute in Australia. In each HTCondor node, a GroupVPN controller and a HTCondor program are installed. To run GLM simulations, GLM software is also installed in nodes.  
+The GRAPLE HTCondor pool consists of a central server (the "master" job scheduler) and distributed nodes (the job "workers" and job "submitters"), all connected securely by the IP-over-P2P (IPOP) GroupVPN overlay virtual network. An example of an HTCondor pool is shown in Figure 1. The server is located in the University of Florida, and job submit/worker nodes are distributed all around the world: for example, at Virginia Tech, University of Wisconsin, a PRAGMA institute in Japan, and a GLEON institute in Australia. 
+
+For each HTCondor node to join the GRAPLE resource pool, both the GroupVPN software and the HTCondor software need to be installed. To run GLM simulations, GLM software is also installed in the nodes from which you submit your jobs. We provide detailed instructions on how to accomplish this in the links below.
 
 ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/overview1.png)
 Figure 1. Overall architecture of HTCondor pool for GRAPLE. The pool consists of distributed resources connected by the IPOP GroupVPN overlay, and allows users to run batches of simulation jobs (e.g. GLM) across the distributed resources.
@@ -17,9 +19,9 @@ Figure 1. Overall architecture of HTCondor pool for GRAPLE. The pool consists of
 
 1. **Preparation step** - To run a GLM simulation job through HTCondor, each node must install GroupVPN controller, HTCondor program, and GLM program before proceeding. 
 
-   a. [GroupVPN installation](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
+   a. [[GroupVPN Installation|GroupVPN-Installation]]
 
-   b. [HTCondor installation](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
+   b. [[HTCondor Installation|HTCondor-Installation]]
 
    c. [GLM for Windows installation](http://aed.see.uwa.edu.au/research/models/GLM/Pages/download_win.php). Click the link and enter your email address. Then you can download GLM software. 
 
@@ -47,4 +49,4 @@ Figure 1. Overall architecture of HTCondor pool for GRAPLE. The pool consists of
 
    d) The GLEON institute receives GLM simulation results from UW and You
 
-Figure 2. Procedures for example job submission and results check. a) A node at UTS submits a job description file to the server at UF, b) The server runs its matchmaker to find available nodes and then sends a list of nodes, c) After receiving a list, the UTS node sends job requests to two nodes, the UW node and you, d) Each node runs the requested GLM simulation and returns a result to the UTS node. 
+Figure 2. Procedures for example job submission and results check. a) A node at UTS submits a job description file to the server at UF, b) The server runs its matchmaker to find available nodes, and then sends a list of nodes, c) After receiving the list of available nodes, the UTS node sends job requests to two nodes, the UW node and you, d) Each node runs the requested GLM simulation and returns results to the UTS node. 
