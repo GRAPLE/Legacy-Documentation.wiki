@@ -33,16 +33,16 @@ _!! Will be modified with actual configurations soon !!_
 1. Read the ‘**End-User License Agreement**’ and check the ‘**I accept the terms in the License Agreement**’ box. Then click ‘**Next**’.
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-7.png)
-1. Select the ‘**Join an existing HTCondor Pool**’ option and enter the ‘**???.???.???.???**’ in the ‘**Hostname of Central Manager**’ input box and then click ‘**Next**’.
+1. Select the ‘**Join an existing HTCondor Pool**’ option and enter the ‘**10.254.0.1**’ in the ‘**Hostname of Central Manager**’ input box and then click ‘**Next**’.
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-8.png)
-1. Check ‘**Submit jobs to HTCondor Pool**’ and select the ‘**When keyboard has been idle for 15 minutes and CPU is idle**’ option, and then click ‘**Next**’.
+1. Check ‘**Submit jobs to HTCondor Pool**’ and select the ‘**Always run jobs and never suspend them**’ option, and then click ‘**Next**’.
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-9.png)
-1. Enter ‘**???.???.???**’ in  the ‘**Accounting Domain**’ box then click ‘**Next**’.
+1. Enter ‘**ipop**’ in  the ‘**Accounting Domain**’ box then click ‘**Next**’.
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-10.png)
-1. Enter ‘**????.????.???.???**’ into the ‘**Hostname of SMTP Server**’ text box and enter ‘**admin@???.???**’ into the ‘**Email address of administrator**’ text box, and then click ‘**Next**’.
+1. You can skip this step. There is no need to enter a value here.
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-11.png)
 1. The setup wizard automatically detects Java Virtual Machine (VM) Path. 
@@ -51,7 +51,7 @@ _!! Will be modified with actual configurations soon !!_
    * If not, it means that JVM is not installed in your computer so please click ‘**Cancel**’ button and install a JVM through the following link, [https://www.java.com/en/download/](https://www.java.com/en/download/).
    * After installing the VM, click ‘**Next**’.
 
-1. Leave the default value ‘*****’ in the ‘**Host with Read access**’ text box, and enter ‘**???.???.???**’ into the ‘**Host with Write access**’ text box. Enter ‘**???.???.???.???**’ into the ‘**The Host with Administrator access**’ text box after deleting ‘**$(IP_ADDRESS**’ and then click ‘**Next**’.
+1. Leave the default value ‘*****’ in the ‘**Host with Read access**’ text box, and enter ‘*****’ into the ‘**Host with Write access**’ text box. Enter ‘*****’ into the ‘**The Host with Administrator access**’ text box after deleting ‘**$(IP_ADDRESS)**’ and then click ‘**Next**’.
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-13.png)
 1. Choose ‘**No**’ for the question ‘**Enable VM Universe**’ and click ‘**Next**’.
