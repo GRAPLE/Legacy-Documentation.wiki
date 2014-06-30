@@ -54,10 +54,9 @@ _!! Will be updated with actual configuration soon!!_
     
     The last 5 lines are the most important lines because they show the node connecting to XMPP server and becoming ONLINE. If you do not see this message, that means that you have not properly connected.
 
-2. Run GroupVPN on another machine using same credentials and they will connect with each other.
+2. Verify connectivity by pinging the Condor Central Manager.
 
-    By default, addresses are assigned dynamically on a round-robin fashion. Alternatively, you can assign addresses for your peers yourself through an additional configuration file. Please refer to our [[FAQs|FAQs]] for details.
-
+    Once you have successfully connected to IPoP network, the condor central manager is reachable at IP address 10.254.0.1. Open a console window by running the cmd.exe executable. Enter the command "ping 10.254.0.1" and press the return key. The output should indicate if the host is reachable and the time taken to contact it.
 ***
 
 ### Close GroupVPN software
