@@ -8,3 +8,6 @@
 * **Simulation examples**
     * [[Lake Mendota Simulation|Lake Mendota Simulation]]
     * [[Placeholder2|Placeholder2]]
+
+* **Frequently Asked Questions**
+    * [[FAQ|FAQ]]
