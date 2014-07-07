@@ -1,0 +1,3 @@
+1. When running the _setup_interface.bat_ file, I receive the following error message: _'python' is not recognized as an internal or external command, operable program or batch file._
+
+The problem is most likely due to the batch file not finding the python executable. The batch file assumes it is located in the default location _c:\python27_. However if you have python installed in a different location then you need edit the batch file with the actual location. We make this assumption in a few places so you may see a similar error again. The easiest way to resolve this is to add the correct python folder to your PATH environment variable.
