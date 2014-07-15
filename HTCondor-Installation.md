@@ -1,7 +1,5 @@
-_!! Will be modified with actual configurations soon !!_ 
-
 ### Software Download 
-1. Go to [http://research.cs.wisc.edu/htcondor/downloads/](http://research.cs.wisc.edu/htcondor/downloads/), and download the most current stable version as shown below. 
+1. Go to [http://research.cs.wisc.edu/htcondor/downloads/](http://research.cs.wisc.edu/htcondor/downloads/), and download stable version 8.0.6-225363. 
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-1.png)
 
@@ -51,7 +49,7 @@ _!! Will be modified with actual configurations soon !!_
    * If not, it means that JVM is not installed in your computer so please click ‘**Cancel**’ button and install a JVM through the following link, [https://www.java.com/en/download/](https://www.java.com/en/download/).
    * After installing the VM, click ‘**Next**’.
 
-1. Leave the default value ‘*****’ in the ‘**Host with Read access**’ text box, and enter ‘*****’ into the ‘**Host with Write access**’ text box. Enter ‘*****’ into the ‘**The Host with Administrator access**’ text box after deleting ‘**$(IP_ADDRESS)**’ and then click ‘**Next**’.
+1. Leave the default ‘\*’ value in the ‘**Host with Read access**’ text box, and enter ‘\*’ into the ‘**Host with Write access**’ text box. Enter ‘**$(IP_ADDRESS)**’ into the ‘**The Host with Administrator access**’ text box and then click ‘**Next**’.
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-13.png)
 1. Choose ‘**No**’ for the question ‘**Enable VM Universe**’ and click ‘**Next**’.
@@ -75,4 +73,12 @@ _!! Will be modified with actual configurations soon !!_
 1. After installation, you have to restart your computer.
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-20.png)
-   * If you have unsaved programs such as _Word_, _Excel_, or _research programs_, you should save it before restarting your machine. If you are ready, click ‘**Yes**’ to restart your computer.
+   
+   * Before you restart, edit your c:\\condor\\condor_config file with the following values. If any line is preceded with an hash sign ‘**#**’, remove it.  
+   ```
+PRIVATE_NETWORK_NAME = ipop
+PRIVATE_NETWORK_INTERFACE = $(NETWORK_INTERFACE)
+NO_DNS = True
+   ```
+   * Finally, if you have unsaved programs such as _Word_, _Excel_, or _research programs_, you should save it before restarting your machine. 
+   * When ready, click ‘**Yes**’ to restart your computer.
