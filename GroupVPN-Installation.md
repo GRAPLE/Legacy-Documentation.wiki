@@ -26,7 +26,7 @@
 
 1. You will need the configuration file you requested by email before you proceed to the next step. 
 
-1. Copy the configuration file to the folder you extracted IPOP in step 2. Overwrite the existing file if prompted to do so.
+1. Copy the configuration file to the folder you extracted IPOP in step 2. Overwrite the existing file if prompted to do so. If you received more than one configuration file, each file is to be used on a separate PC. Do not duplicate a configuration file on multiple PCs as this will cause errors.
   
 1. Open a Windows command console with administrative privileges.
 
@@ -37,7 +37,7 @@
 setup-interface.bat
  ```
 
-1. In the same command console, Install IPOP Service using the following command.
+1. In the same command console, install IPOP Service using the following command.
  ```
 IPoPSvc --install
  ```
@@ -55,7 +55,7 @@ net start IPoPService
 
 1. Verify connectivity by pinging the Condor Central Manager.
 
-   Once you have successfully connected to IPOP network, the condor central manager is reachable at IP address 10.254.0.1. Open a console window and enter the following command. 
+   Once you have successfully connected to IPOP network, the condor central manager is reachable at IP address 10.254.0.1. In the command console run the following command. 
 
  ```
 ping 10.254.0.1
@@ -74,3 +74,8 @@ ping 10.254.0.1
  ```
 net stop IPoPService
  ```
+
+***
+
+### Troubleshooting
+1. If you are experiencing difficulties getting your system successfully started further literature is available  in the GRAPLE FAQs and at [IPOP-Project website](https://github.com/ipop-project/documentation/wiki).
