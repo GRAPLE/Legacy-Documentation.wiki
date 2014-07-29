@@ -1,17 +1,15 @@
-_!! Will be updated with actual configuration soon!!_
+### Preparation: 
+1. You will need a proper configuration file to join the GRAPLE IPOP overlay. To obtain this configuration file, please send an email to Ken Subratie [kcratie at ufl.edu]. Please include in your email your name, affiliation, and the number of computers you are going to connect to the GRAPLE resource pool.
 
+**Installation of dependencies**
 
-***
-
-### Preparation: Installation of dependencies
-
-1. Install [MS Visual C++ Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
+1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40784)
 
 1. Install [Python 2.7 for Windows](http://www.python.org/ftp/python/2.7.5/python-2.7.5.msi).
 
-2. Install [tap-installer from OpenVPN](http://swupdate.openvpn.org/community/releases/tap-windows-9.9.2_3.exe).
+1. Install [tap-installer from OpenVPN](http://swupdate.openvpn.org/community/releases/tap-windows-9.9.2_3.exe).
 
-3. Rename the newly installed tap-device to '**ipop**'.
+1. Rename the newly installed tap-device to '**ipop**'.
 
     ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-1.jpg)
     
@@ -22,42 +20,57 @@ _!! Will be updated with actual configuration soon!!_
     
 ### Install GroupVPN
 
-1. [Download GroupVPN for Windows](http://goo.gl/t7HxnU).
+1. [Download GroupVPN for Windows](http://goo.gl/sY5yvo).
 
-2. Extract '**ipop-14.01.1-x86_32_win7**'.
+1. Extract '**ipop-14.07.0-x86_win7.zip**', preferably to your system root folder, e.g., _C:\_. You should have a directory similar to c:\ipop-14.07.0-x86_win7.
 
-3. You need a proper configuration file to join the GRAPLE IPOP overlay. To obtain this configuration file, please send an email to Ken Subratie (kcratie at gmail.com). Please include in your email your name, affiliation, and the number of computers you are going to connect to the GRAPLE resource pool.
+1. You will need the configuration file you requested by email before you proceed to the next step. 
 
-4. Wait to receive your configuration file by email before you proceed to the next step. 
+1. Copy the configuration file to the folder you extracted IPOP in step 2. Overwrite the existing file if prompted to do so.
+  
+1. Open a Windows command console with administrative privileges.
 
-5. Copy the configuration file to the folder you extracted IPOP in step 2.
-    
-6. Right-click on '**setup-interface.bat**' file, and click on '**Run as administrator**'.
+    [[https://github.com/ipop-project/documentation/wiki/RunAs.png]]
 
-    ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-3.jpg)
-    
+1. Change your current working directory to the directory containing the IPOP executables and run the following command.
+ ```
+setup-interface.bat
+ ```
+
+1. In the same command console, Install IPOP Service using the following command.
+ ```
+IPoPSvc --install
+ ```
+
+    [[https://github.com/ipop-project/documentation/wiki/SvcInstalled.png]]
 
 ***
 
 ### Run GroupVPN
 
-1. Double-click on '**start_gvpn.bat**' file whenever you want to run GroupVPN and then two command shell windows will show up showing that it is running.
+1. To run in the native mode as a Windows service start the service from the Windows Service Control Manager or run the command
+ ```
+net start IPoPService
+ ```
 
-    ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-6.jpg)
-    * _fpr_ is the X509 fingerprint of the local user
-    * _ip4_ is the IPv4 address of the local user
-    * _ip6_ is the IPv6 address of the local user
-    * _uid_ is the uid of the local user
-    * _type_ means this is a local state message
+1. Verify connectivity by pinging the Condor Central Manager.
 
-    ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-7.jpg)
-    
-    The last 5 lines are the most important lines because they show the node connecting to XMPP server and becoming ONLINE. If you do not see this message, that means that you have not properly connected.
+   Once you have successfully connected to IPOP network, the condor central manager is reachable at IP address 10.254.0.1. Open a console window and enter the following command. 
 
-2. Verify connectivity by pinging the Condor Central Manager.
+ ```
+ping 10.254.0.1
+ ```
 
-    Once you have successfully connected to IPoP network, the condor central manager is reachable at IP address 10.254.0.1. Open a console window by running the cmd.exe executable. Enter the command "ping 10.254.0.1" and press the return key. The output should indicate if the host is reachable and the time taken to contact it.
+   The output should indicate if the host is reachable and the time taken to contact it.
+
+1. (Optional) The service, by default, is not configured to start automatically. You are required to either manually start the service each time the computer boots, or change the service start mode to Automatic (Delayed Start). This start mode allows Windows to automatically start the service at the appropriate time whenever the computer is booted.
+    [[https://github.com/ipop-project/documentation/wiki/AutoDelayedStart.png]]
+
 ***
 
-### Close GroupVPN software
-1. Close two shell windows.
+### Stop IPOP GroupVPN software
+1. The IPOP VPN is stopped by running the net stop command or stopping the service via the Windows Service Control Manager.
+
+ ```
+net stop IPoPService
+ ```
