@@ -79,6 +79,11 @@
 PRIVATE_NETWORK_NAME = ipop
 PRIVATE_NETWORK_INTERFACE = $(NETWORK_INTERFACE)
 NO_DNS = True
+DEFAULT_DOMAIN_NAME = ipop
+ ```
+   * The network interface needs to be set to the IP address of the IPOP interface. Please replace the __x__ with the actual number you have been assigned. I can be found in the IPOP configuration file you received.
+ ```
+NETWORK_INTERFACE = 10.254.0.x 
    ```
    * Finally, if you have unsaved programs such as _Word_, _Excel_, or _research programs_, you should save it before restarting your machine. 
    * When ready, click ‘**Yes**’ to restart your computer.
