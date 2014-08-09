@@ -81,7 +81,7 @@ PRIVATE_NETWORK_INTERFACE = $(NETWORK_INTERFACE)
 NO_DNS = True
 DEFAULT_DOMAIN_NAME = ipop
  ```
-   * The network interface needs to be set to the IP address of the IPOP interface. Please replace the __x__ with the actual number you have been assigned. I can be found in the IPOP configuration file you received.
+   * The network interface needs to be set to the IP address of the IPOP interface. Please replace the _x_ with the actual number you have been assigned. It can be found in the IPOP configuration file you received.
  ```
 NETWORK_INTERFACE = 10.254.0.x 
    ```
