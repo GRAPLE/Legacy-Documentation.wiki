@@ -81,7 +81,7 @@ PRIVATE_NETWORK_INTERFACE = $(NETWORK_INTERFACE)
 NO_DNS = True
 DEFAULT_DOMAIN_NAME = ipop
  ```
-   * The field _NETWORK_INTERFACE_ needs to be set to the IP address of the IPOP interface. It can be found in the IPOP configuration file you received in the _"ipv4"_ line. You will update your config with an entry similiar to below. You will have to replace the _x_ with the actual number you have been assigned. 
+   * The field _NETWORK_INTERFACE_ needs to be set to the IP address of the IPOP interface. The IP address can be found in the IPOP configuration file you received in the _"ipv4"_ line. You will update your config with an entry similar to what is indicated below. You will have to replace the _x_ with the actual number you have been assigned. 
  ```
 NETWORK_INTERFACE = 10.254.0.x 
  ```
