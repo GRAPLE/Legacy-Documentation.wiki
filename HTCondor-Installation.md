@@ -46,7 +46,7 @@
 1. The setup wizard automatically detects Java Virtual Machine (VM) Path. 
 
     ![]( https://raw.githubusercontent.com/GRAPLE/documentation/master/condor-win-12.png)
-   * If not, it means that JVM is not installed in your computer so please click ‘**Cancel**’ button and install a JVM through the following link, [https://www.java.com/en/download/](https://www.java.com/en/download/).
+   * If not, it means that JVM is not installed in your computer. At this time, Java is not required so you can safely proceed with this field blank. If you desire Java as part of your installation, please click the ‘**Cancel**’ button and install a JVM through the following link, [https://www.java.com/en/download/](https://www.java.com/en/download/). You will then need to restart the installation.
    * After installing the VM, click ‘**Next**’.
 
 1. Leave the default ‘\*’ value in the ‘**Host with Read access**’ text box, and enter ‘\*’ into the ‘**Host with Write access**’ text box. Enter ‘**$(IP_ADDRESS)**’ into the ‘**The Host with Administrator access**’ text box and then click ‘**Next**’.
@@ -81,9 +81,9 @@ PRIVATE_NETWORK_INTERFACE = $(NETWORK_INTERFACE)
 NO_DNS = True
 DEFAULT_DOMAIN_NAME = ipop
  ```
-   * The network interface needs to be set to the IP address of the IPOP interface. Please replace the _x_ with the actual number you have been assigned. It can be found in the IPOP configuration file you received.
+   * The field _NETWORK_INTERFACE_ needs to be set to the IP address of the IPOP interface. It can be found in the IPOP configuration file you received in the _"ipv4"_ line. You will update your config with an entry similiar to below. You will have to replace the _x_ with the actual number you have been assigned. 
  ```
 NETWORK_INTERFACE = 10.254.0.x 
-   ```
+ ```
    * Finally, if you have unsaved programs such as _Word_, _Excel_, or _research programs_, you should save it before restarting your machine. 
    * When ready, click ‘**Yes**’ to restart your computer.
