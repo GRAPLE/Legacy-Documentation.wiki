@@ -36,7 +36,7 @@
 
 1. Change your current working directory to the directory containing the IPOP executables and run the following command.
  ```
-setup-interface.bat
+setup_interface.bat
  ```
 
 1. In the same command console, install IPOP Service using the following command.
