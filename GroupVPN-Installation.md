@@ -3,7 +3,9 @@
 
 **Installation of dependencies**
 
-1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40784)
+1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2010](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
+
+1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40784). (Both are currently required.)
 
 1. Install [Python 2.7 for Windows](http://www.python.org/ftp/python/2.7.5/python-2.7.5.msi).
 
@@ -26,9 +28,9 @@
 
 1. You will need the configuration file you requested by email before you proceed to the next step. 
 
-1. Copy the configuration file to the folder you extracted IPOP in step 2. Overwrite the existing file if prompted to do so. If you received more than one configuration file, each file is to be used on a separate PC. Do not duplicate a configuration file on multiple PCs as this will cause errors.
+1. Replace the default configuration file, _config.json_, in the IPOP folder with the new one you received. If you received more than one configuration file, each file is to be used on a separate PC. Do not duplicate a configuration file on multiple PCs as this will cause errors.
   
-1. Open a Windows command console with administrative privileges.
+1. Open a Windows command console with administrative privileges, by right clicking on _Command Prompt_ and selecting _Run as administrator_.
 
     [[https://github.com/ipop-project/documentation/wiki/RunAs.png]]
 
@@ -61,7 +63,7 @@ net start IPoPService
 ping 10.254.0.1
  ```
 
-   The output should indicate if the host is reachable and the time taken to contact it.
+   The output should indicate if the host is reachable and the time taken to contact it. Please note, that it can take up to a minute for the IPOP service to fully initialize and the ping test to work.
 
 1. (Optional) The service, by default, is not configured to start automatically. You are required to either manually start the service each time the computer boots, or change the service start mode to Automatic (Delayed Start). This start mode allows Windows to automatically start the service at the appropriate time whenever the computer is booted.
     [[https://github.com/ipop-project/documentation/wiki/AutoDelayedStart.png]]
