@@ -11,7 +11,7 @@ Running a simulation using HT-Condor, IPOP, and Python is a reasonably straight 
 
 
 Sim – a single instance or run of a simulation.  
-Job – one or more simulations archived together and executed serially as a single batch job.
+Job – one or more simulations archived together and executed serially as a single batch operation.
 
 
 ## Simulation format and layout
