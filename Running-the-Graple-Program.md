@@ -4,10 +4,10 @@ Running a simulation using HT-Condor, IPOP, and Python is a reasonably straight 
 
 ## Prerequisites:
 1. An x86 PC running Windows 7 or Windows Server 2008 R2.
-1. IPOP VPN
-1. HT-Condor
+1. [IPOP VPN](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
+1. [HT-Condor](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
 1. Python 2.7 
-1. GRAPLE batch program
+1. [GRAPLE Program]()
 
 
 Sim – a single instance or run of a simulation.  
@@ -15,11 +15,11 @@ Job – one or more simulations archived together and executed serially as a sin
 
 
 ## Simulation format and layout
-You will need to layout your files a directory in the following manner. Under the simulation top level folder, “SimRoot”, create the following directories:  Condor, GLM, Graple, Scripts, Sims. These directories will contain the following files:
-Condor – the Condor scripts used to schedule the jobs
-GLM – the GLM executable and libraries for running the simulations
-Graple – the job batching program which optimizes workload and simplifies usage
-Scripts – One or more R scripts used for post-processing the GLM output
+You will need to layout your files a directory in the following manner. Under the simulation top level folder, “SimRoot”, create the following directories:  Condor, GLM, Graple, Scripts, Sims. These directories will contain the following files:  
+Condor – the Condor scripts used to schedule the jobs  
+GLM – the GLM executable and libraries for running the simulations  
+Graple – the job batching program which optimizes workload and simplifies usage  
+Scripts – One or more R scripts used for post-processing the GLM output  
 Sims – contains sub-directories of simulation folders. Each one is a self-contained simulation to be run and should be named Simxxx (where xxx is a monotonic increasing numerical suffix).
 
 
@@ -27,7 +27,7 @@ IMAGE Placeholder
 
 
 ## Workflow
-There are 3 phases of Graple’s workflow – Simulation _Preparation_, _Execution_, and Results _Collation_.  
+There are 3 phases of Graple’s workflow – Simulation _Preparation_, _Execution_, and _Results Collation_.  
 
 ###Simulation Preparation
 This is the default mode for Graple when invoked without any parameters.
@@ -46,4 +46,3 @@ Invoking Graple with the _fixup_ option on the client system will cause it to un
 1. Invoke Graple without any paramters
 1. Check Condor status
 1. When jobs are completed, run _Graple -fixup_
-
