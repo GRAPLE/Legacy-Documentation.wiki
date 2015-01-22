@@ -7,7 +7,7 @@ Running a simulation using HT-Condor, IPOP, and Python is a reasonably straight 
 1. [IPOP VPN](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
 1. [HT-Condor](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
 1. Python 2.7 
-1. [GRAPLE Program]()
+1. [GRAPLE Program](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.1/Graple-v1.0-Beta.1.zip)
 
 
 Sim – a single instance or run of a simulation.  
