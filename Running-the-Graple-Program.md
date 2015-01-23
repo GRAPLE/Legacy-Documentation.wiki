@@ -1,5 +1,5 @@
 # Running Simulations using Graple
-Running a simulation using HT-Condor, IPOP, and Python is a reasonably straight forward endeavor.
+Running a simulation using HT-Condor, IPOP, and Python is a reasonably straightforward endeavor.
 
 
 ## Prerequisites:
@@ -9,9 +9,9 @@ Running a simulation using HT-Condor, IPOP, and Python is a reasonably straight 
 1. Python 2.7 
 1. [GRAPLE Program](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.1/Graple-v1.0-Beta.1.zip)
 
-
-Sim – a single instance or run of a simulation.  
-Job – one or more simulations archived together and executed serially as a single batch operation.
+## Notation:
+Sim – a single GLM simulation.
+Job – an HTCondor job, consisting of one or more GLM simulations that are archived together and executed serially on an HTCondor node. Jobs include more than one simulation because using HTCondor to execute short-running simulations (e.g. seconds) is not quite effective.
 
 
 ## Simulation format and layout
@@ -34,21 +34,21 @@ There are 3 phases of Graple’s workflow – Simulation _Submission_, _Executio
 
 ###Simulation Submission
 This is the mode for Graple when you invoke _SubmitGrapleBatch_.
-A series of ZIP archives are created where each one represents a batch job that is scheduled with Condor. Each archive contains the GLM, Scripts, and one or more Sims/Simxxx folders. On the Condor execute node all files in the archive will be unpacked to a single unique directory and the simulation executed. 
+A series of tar/bz2 compressed archives are created, where each one stores all information to execute a batch Job scheduled with HTCondor. Each archive contains the GLM, Scripts, and one or more Sims/Simxxx folders. HTOn the Condor execute node all files in the archive will be unpacked to a single unique directory and the simulation executed. 
 
 ###Simulation Execution
-This is automatically invoked on the Condor execute node. For each simulation Graple will run GLM and place its output in a Results sub-directory.  It will then invoke the top level R script with the Results directory path. The output of R should be placed in the same folder. Upon completion of all the simulaltions, Graple will archive the all the outputs that were run in the job. The Results archive will then be transferred to the host that initiated the job. 
+This is automatically invoked on the HTCondor execute node. For each simulation Graple will run GLM and place its output in a Results sub-directory.  It will then invoke the top level R script with the Results directory path. The output of R should be placed in the same folder. Upon completion of all the simulaltions, Graple will archive the all the outputs that were run in the job. The Results archive will then be transferred to the host that initiated the job. 
 
 ### Results Collation
-When your simulation is complete -- this can be verified with condor_status or condor_q -- invoking _ProcessGrapleBatchOutputs.py_ will unpack the results archives for all the jobs that have been completed. The results are copied into the SimsRoot/Results/Simxxx/results directory.
+Wait until all your jobs are finished running -- this can be verified with condor_q (your queue should have no jobs). When your simulations are all complete, invoke _ProcessGrapleBatchOutputs.py_ to retrieve the results. This script will unpack the results archives for all the jobs that have been completed. The results are copied into the SimsRoot/Results/Simxxx/results directory.
 
 
 
-##Usage
+## Usage - quick start guide
 1. Download [Graple setup archive](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.1/Graple-v1.0-Beta.1.zip)  
 1. Extract the contents of the archive to a location of your choice, eg., _c:\_ .
-1. Copy your files into GLM, Scripts & Sims folders.
-1. From the SimRoot folder, invoke "python SubmitGrapleBatch.py"
-1. Check for job completion using _condor_status_    
-1. From the SimRoot folder, run "python ProcessGrapleBatchOutputs.py"  
-Note that you can also double click the _py_ files from within windows explorer.
+1. Copy the proper files into the GLM, Scripts & Sims folders.
+1. From the SimRoot folder, run "python SubmitGrapleBatch.py" (or double-click -- see below)
+1. Check for job completion using _condor_q_  in a command-line terminal  
+1. From the SimRoot folder, run "python ProcessGrapleBatchOutputs.py"  (or double-click -- see below)
+Note that you can also double click the _py_ files from within windows explorer - but you need to make sure the default program to open .py files is Python. You can do this by right-clicking the file, click the "Change..." button in "opens with", and select Python
