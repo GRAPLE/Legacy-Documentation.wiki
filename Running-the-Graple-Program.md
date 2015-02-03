@@ -7,7 +7,7 @@ Running a simulation using HT-Condor, IPOP, and Python is a reasonably straightf
 1. [IPOP VPN](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
 1. [HT-Condor](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
 1. Python 2.7 
-1. [GRAPLE Program](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.1/Graple-v1.0-Beta.1.zip)
+1. [GRAPLE Program](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.2/Graple-v1_0-Beta2.zip)
 
 ## Notation:
 Sim – a single GLM simulation.
@@ -45,10 +45,11 @@ Wait until all your jobs are finished running -- this can be verified with condo
 
 
 ## Usage - quick start guide
-1. Download [Graple setup archive](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.1/Graple-v1.0-Beta.1.zip)  
+1. Download [Graple setup archive]https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.2/Graple-v1_0-Beta2.zip)  
 1. Extract the contents of the archive to a location of your choice, eg., _c:\_ .
-1. Copy the proper files into the GLM, Scripts & Sims folders.
-1. From the SimRoot folder, run "python SubmitGrapleBatch.py" (or double-click -- see below)
+1. From the SimRoot folder, run "python CreateWorkingFolders.py" (or double-click -- see below)  
+1. Copy the proper files into the GLM, Scripts & Sims folders.  
+1. From the SimRoot folder, run "python SubmitGrapleBatch.py" (or double-click -- see below)  
 1. Check for job completion using _condor_q_  in a command-line terminal  
-1. From the SimRoot folder, run "python ProcessGrapleBatchOutputs.py"  (or double-click -- see below)
+1. From the SimRoot folder, run "python ProcessGrapleBatchOutputs.py"  (or double-click -- see below)  
 Note that you can also double click the _py_ files from within windows explorer - but you need to make sure the default program to open .py files is Python. You can do this by right-clicking the file, click the "Change..." button in "opens with", and select Python
