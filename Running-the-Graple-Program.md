@@ -43,7 +43,7 @@ This is automatically invoked on the HTCondor execute node. For each simulation 
 Wait until all your jobs are finished running -- this can be verified with condor_q (your queue should have no jobs). When your simulations are all complete, invoke _ProcessGrapleBatchOutputs.py_ to retrieve the results. This script will unpack the results archives for all the jobs that have been completed. The results are copied into the SimsRoot/Results/Simxxx/results directory.
 
 
-## Configurable Parameter
+## Configurable Parameters
 GRAPLE supports configurable parameters to modify its default behavior. In the graple.py script there is a CONFIG dictionary data structure with the parameters and there values that can be changed. Below is a description of the parameter names and their description.  
 
 1. SimsPerJob:.  
