@@ -7,7 +7,7 @@ Running a simulation using HT-Condor, IPOP, and Python is a reasonably straightf
 1. [IPOP VPN](https://github.com/GRAPLE/documentation/wiki/GroupVPN-Installation)
 1. [HT-Condor](https://github.com/GRAPLE/documentation/wiki/HTCondor-Installation)
 1. Python 2.7 
-1. [GRAPLE Program](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.2/Graple-v1_0-Beta2.zip)
+1. [GRAPLE Program](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.3/Graple-v1_0-Beta3.zip)
 
 ## Notation:
 Sim – a single GLM simulation.
@@ -43,9 +43,18 @@ This is automatically invoked on the HTCondor execute node. For each simulation 
 Wait until all your jobs are finished running -- this can be verified with condor_q (your queue should have no jobs). When your simulations are all complete, invoke _ProcessGrapleBatchOutputs.py_ to retrieve the results. This script will unpack the results archives for all the jobs that have been completed. The results are copied into the SimsRoot/Results/Simxxx/results directory.
 
 
+## Configurable Parameter
+GRAPLE supports configurable parameters to modify its default behavior. In the graple.py script there is a CONFIG dictionary data structure with the parameters and there values that can be changed. Below is a description of the parameter names and their description.  
+
+1. SimsPerJob:.  
+1. RunR:.  
+1. Rmain:.  
+1. Rexe:.  
+1. LogFile:.  
+1. SubmitMode:.  
 
 ## Usage - quick start guide
-1. Download [Graple setup archive]https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.2/Graple-v1_0-Beta2.zip)  
+1. Download [Graple setup archive]https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.3/Graple-v1_0-Beta3.zip)  
 1. Extract the contents of the archive to a location of your choice, eg., _c:\_ .
 1. From the SimRoot folder, run "python CreateWorkingFolders.py" (or double-click -- see below)  
 1. Copy the proper files into the GLM, Scripts & Sims folders.  
