@@ -54,7 +54,7 @@ GRAPLE supports configurable parameters to modify its default behavior. In the g
 1. SubmitMode:.  
 
 ## Usage - quick start guide
-1. Download [Graple setup archive]https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.3/Graple-v1_0-Beta3.zip)  
+1. Download [Graple setup archive](https://github.com/GRAPLE/htcondor_glm/releases/download/v1.0-beta.3/Graple-v1_0-Beta3.zip)  
 1. Extract the contents of the archive to a location of your choice, eg., _c:\_ .
 1. From the SimRoot folder, run "python CreateWorkingFolders.py" (or double-click -- see below)  
 1. Copy the proper files into the GLM, Scripts & Sims folders.  
